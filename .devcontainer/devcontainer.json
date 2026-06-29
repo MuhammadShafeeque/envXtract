@@ -4,7 +4,7 @@
   
   // Features for additional tools
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {
       "version": "latest",
       "enableNonRootDocker": "true"
     }
